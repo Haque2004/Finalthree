@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "13257523593",
+    "firebase_url": "https://studentcoursemanagerdb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "studentcoursemanagerdb",
+    "storage_bucket": "studentcoursemanagerdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13257523593:android:c323879deadb606ecb2158",
+        "android_client_info": {
+          "package_name": "com.example.finalthree"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgXdty3iPcVQpsPIRAE_kK5G1hA3syhRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13257523593:android:ca6c658788b3ee84cb2158",
+        "android_client_info": {
+          "package_name": "com.example.studentcoursemanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgXdty3iPcVQpsPIRAE_kK5G1hA3syhRs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

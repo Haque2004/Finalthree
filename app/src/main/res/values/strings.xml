@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Student Course Manager</string>
+    <string name="no_courses">No courses added yet</string>
+    <string name="add_course">Add Course</string>
+
+    <string-array name="credit_hours_array">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <string-array name="semester_array">
+        <item>Spring 2025</item>
+        <item>Summer 2025</item>
+        <item>Fall 2025</item>
+    </string-array>
+</resources>
